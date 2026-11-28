@@ -138,9 +138,9 @@ Then place your logo at `static/logo.png`.
 
 | Field | Example |
 |---|---|
-| Company Name | Esveen Energy Private Limited |
+| Company Name | XXXX Private Limited |
 | Capacity (AC) | 20 MW |
-| Location | Vembakkam, Tiruvannamalai, Tamil Nadu |
+| Location | Village, District, Tamil Nadu |
 | Project Cost | ₹ 120 Crores |
 | PPA Tariff | ₹ 4.80/unit |
 | Debt % | 80% |
